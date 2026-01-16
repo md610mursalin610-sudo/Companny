@@ -16,7 +16,8 @@ export async function POST(req: Request) {
   try {
     expected = getAdminPassword();
     sessionToken = getAdminSessionToken();
-  } catch {
+  } catch (err) {
+    console.error('Admin login misconfigured:', err);
     return NextResponse.json({ ok: false, error: 'Server misconfigured' }, { status: 500 });
   }
 

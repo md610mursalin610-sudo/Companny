@@ -4,7 +4,8 @@ import { getSupabaseAdmin } from '@/lib/supabaseServer';
 import { ADMIN_COOKIE_NAME, getAdminSessionToken } from '@/lib/adminAuth';
 
 export async function GET() {
-  const token = cookies().get(ADMIN_COOKIE_NAME)?.value;
+  const cookieStore = await cookies();
+  const token = cookieStore.get(ADMIN_COOKIE_NAME)?.value;
 
   let expected: string;
   try {
