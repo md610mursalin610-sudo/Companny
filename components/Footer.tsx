@@ -17,17 +17,21 @@ const footerLinks: FooterSection[] = [
   {
     label: 'Explore',
     links: [
-      { title: 'Work', href: '#work' },
-      { title: 'Services', href: '#services' },
-      { title: 'Process', href: '#process' },
-      { title: 'Studio', href: '#about' },
+      { title: 'Home', href: '/' },
+      { title: 'Services', href: '/services' },
+      { title: 'Work', href: '/work' },
+      { title: 'Process', href: '/process' },
+      { title: 'Testimonials', href: '/testimonials' },
+      { title: 'Pricing', href: '/pricing' },
+      { title: 'FAQ', href: '/faq' },
+      { title: 'Studio', href: '/about' },
     ],
   },
   {
     label: 'Connect',
     links: [
-      { title: 'Start a Project', href: '#contact' },
-      { title: 'hello@aura.studio', href: 'mailto:hello@aura.studio' },
+      { title: 'Start a Project', href: '/contact' },
+      { title: 'hello@syed.studio', href: 'mailto:hello@syed.studio' },
       { title: 'Careers', href: '#' },
     ],
   },
@@ -61,7 +65,7 @@ export const Footer: React.FC = () => {
         <AnimatedContainer className="space-y-6">
           <div className="flex items-center gap-2">
             <span className="text-2xl font-bold tracking-tighter text-white">
-              AURA<span className="text-indigo-500">.</span>
+              SYED<span className="text-indigo-500">.</span>
             </span>
           </div>
           <p className="text-neutral-400 text-sm leading-relaxed max-w-xs">
@@ -70,7 +74,7 @@ export const Footer: React.FC = () => {
             Based in San Francisco, working globally.
           </p>
           <p className="text-neutral-600 text-sm pt-4">
-            © {new Date().getFullYear()} Aura Studio. All rights reserved.
+            © {new Date().getFullYear()} Syed Studio. All rights reserved.
           </p>
         </AnimatedContainer>
 

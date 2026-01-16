@@ -36,9 +36,9 @@ const projects: Project[] = [
 
 export const Work: React.FC = () => {
   return (
-    <section id="work" className="py-32 bg-background">
-      <div className="container mx-auto px-6 md:px-12">
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-20">
+    <section id="work" className="py-24 md:py-32 bg-background border-t border-white/5">
+      <div className="container mx-auto px-5 sm:px-6 md:px-12">
+        <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 md:mb-20">
           <motion.div
             initial={{ opacity: 0, x: -20 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -57,7 +57,7 @@ export const Work: React.FC = () => {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            href="#"
+            href="/work"
             className="hidden md:flex items-center gap-2 text-white hover:text-indigo-400 transition-colors mt-4 md:mt-0"
           >
             View all projects <ArrowUpRight size={18} />
@@ -96,8 +96,8 @@ export const Work: React.FC = () => {
         </div>
 
         <div className="mt-24 text-center md:hidden">
-            <a
-            href="#"
+          <a
+            href="/work"
             className="inline-flex items-center gap-2 text-white hover:text-indigo-400 transition-colors"
           >
             View all projects <ArrowUpRight size={18} />

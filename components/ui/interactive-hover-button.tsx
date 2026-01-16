@@ -15,7 +15,7 @@ export const InteractiveHoverButton = React.forwardRef<
     <button
       ref={ref}
       className={cn(
-        "group relative w-auto min-w-[160px] cursor-pointer overflow-hidden rounded-full border border-white/10 bg-white/5 p-3 px-6 text-center font-semibold text-white backdrop-blur-md transition-all hover:bg-white hover:border-white hover:scale-105",
+        "group relative w-auto min-w-[160px] cursor-pointer overflow-hidden rounded-full border border-white/10 bg-white/5 p-3 px-6 text-center font-semibold text-white backdrop-blur-md transition-all hover:bg-white hover:border-white hover:scale-[1.03] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500/60 focus-visible:ring-offset-2 focus-visible:ring-offset-background disabled:opacity-60 disabled:cursor-not-allowed",
         className,
       )}
       {...props}

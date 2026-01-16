@@ -7,6 +7,7 @@ import { InteractiveHoverButton } from './ui/interactive-hover-button';
 export const Hero: React.FC = () => {
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
+
       {/* Background Elements */}
       <div className="absolute inset-0 z-0">
         <ShaderAnimation />
@@ -23,7 +24,7 @@ export const Hero: React.FC = () => {
           className="inline-block px-4 py-1.5 mb-8 rounded-full border border-white/10 bg-white/5 backdrop-blur-sm"
         >
           <span className="text-xs font-medium tracking-widest uppercase text-indigo-300">
-            Available for Q3 2024
+            Available for new projects
           </span>
         </motion.div>
 
@@ -33,9 +34,9 @@ export const Hero: React.FC = () => {
           transition={{ duration: 0.8, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
           className="text-5xl md:text-7xl lg:text-9xl font-bold tracking-tighter text-white mb-8 leading-[0.9]"
         >
-          Design for the <br />
+          Premium UI/UX <br />
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-purple-400">
-            Digital Future.
+            for fast-moving teams.
           </span>
         </motion.h1>
 
@@ -45,8 +46,8 @@ export const Hero: React.FC = () => {
           transition={{ duration: 0.8, delay: 0.4 }}
           className="text-lg md:text-xl text-neutral-400 max-w-2xl mx-auto mb-12 leading-relaxed"
         >
-          We build premium digital experiences for ambitious brands.
-          Blurring the line between aesthetics and functionality.
+          Syed Studio designs clean, conversion-focused interfaces for startups and businesses.
+          From landing pages to full products.
         </motion.p>
 
         <motion.div
@@ -57,11 +58,11 @@ export const Hero: React.FC = () => {
         >
           <InteractiveHoverButton 
             text="Start a Project" 
-            onClick={() => window.location.href = '#contact'}
+            onClick={() => window.location.href = '/contact'}
           />
           <InteractiveHoverButton 
             text="View Selected Work" 
-            onClick={() => window.location.href = '#work'}
+            onClick={() => window.location.href = '/work'}
             className="border-white/5 bg-white/0"
           />
         </motion.div>

@@ -15,7 +15,7 @@ type ApiMessage = { role: 'user' | 'assistant'; content: string };
 export const ChatAgent: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [messages, setMessages] = useState<Message[]>([
-    { id: 'init', role: 'model', text: "Hello. I'm Aura, the studio's intake agent. I can help you start a new project or answer questions about our location and services. How can I help?" }
+    { id: 'init', role: 'model', text: "Hello. I'm Syed, the studio's intake agent. I can help you start a new project or answer questions about our services. How can I help?" }
   ]);
   const [inputValue, setInputValue] = useState('');
   const [isLoading, setIsLoading] = useState(false);
@@ -121,7 +121,7 @@ export const ChatAgent: React.FC = () => {
                     <Sparkles size={16} className="text-indigo-400" />
                 </div>
                 <div>
-                    <h3 className="text-white font-semibold text-sm">Aura AI</h3>
+                    <h3 className="text-white font-semibold text-sm">Syed AI</h3>
                     <div className="flex items-center gap-1.5">
                         <span className="w-1.5 h-1.5 bg-green-500 rounded-full animate-pulse" />
                         <span className="text-xs text-neutral-400">Groq • Connected</span>

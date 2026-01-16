@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { ArrowRight, Check } from 'lucide-react';
 
 export const Contact: React.FC = () => {
+
   const [formState, setFormState] = useState<'idle' | 'submitting' | 'success'>('idle');
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
@@ -35,8 +36,8 @@ export const Contact: React.FC = () => {
   };
 
   return (
-    <section id="contact" className="py-32 bg-background relative">
-      <div className="container mx-auto px-6 md:px-12">
+    <section id="contact" className="py-24 md:py-32 bg-background relative border-t border-white/5">
+      <div className="container mx-auto px-5 sm:px-6 md:px-12">
         <div className="max-w-4xl mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 20 }}

@@ -8,6 +8,10 @@ import { About } from './components/About';
 import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
 import { ChatAgent } from './components/ChatAgent';
+import { Testimonials } from './components/Testimonials';
+import { Pricing } from './components/Pricing';
+import { FAQ } from './components/FAQ';
+import { FinalCTA } from './components/FinalCTA';
 
 function App() {
   return (
@@ -19,7 +23,11 @@ function App() {
         <About />
         <Services />
         <Process />
+        <Testimonials />
         <Work />
+        <Pricing />
+        <FAQ />
+        <FinalCTA />
         <Contact />
       </main>
 

@@ -3,15 +3,15 @@ import { motion } from 'framer-motion';
 
 export const About: React.FC = () => {
   return (
-    <section id="about" className="py-32 bg-background relative overflow-hidden">
+    <section id="about" className="py-24 md:py-32 bg-background relative overflow-hidden border-t border-white/5">
         {/* Background Texture */}
         <div className="absolute inset-0 opacity-20" style={{
             backgroundImage: `radial-gradient(#404040 1px, transparent 1px)`,
             backgroundSize: '32px 32px'
         }}></div>
 
-      <div className="container mx-auto px-6 md:px-12 relative z-10">
-        <div className="flex flex-col lg:flex-row gap-16 items-center">
+      <div className="container mx-auto px-5 sm:px-6 md:px-12 relative z-10">
+        <div className="flex flex-col lg:flex-row gap-12 md:gap-16 items-center">
           <motion.div
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}

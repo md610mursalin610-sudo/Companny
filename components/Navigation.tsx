@@ -1,24 +1,31 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
+import { usePathname } from 'next/navigation';
 import { NavItem } from '../types';
 import { InteractiveHoverButton } from './ui/interactive-hover-button';
 
 const navItems: NavItem[] = [
-  { label: 'Work', href: '#work' },
-  { label: 'Services', href: '#services' },
-  { label: 'Process', href: '#process' },
-  { label: 'Studio', href: '#about' },
+  { label: 'Home', href: '/' },
+  { label: 'Services', href: '/services' },
+  { label: 'Work', href: '/work' },
+  { label: 'Process', href: '/process' },
+  { label: 'Testimonials', href: '/testimonials' },
+  { label: 'Pricing', href: '/pricing' },
+  { label: 'FAQ', href: '/faq' },
+  { label: 'Studio', href: '/about' },
 ];
 
 export const Navigation: React.FC = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const pathname = usePathname();
 
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 50);
     };
+
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
@@ -33,9 +40,9 @@ export const Navigation: React.FC = () => {
         animate={{ y: 0 }}
         transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
       >
-        <div className="container mx-auto px-6 md:px-12 flex items-center justify-between">
-          <a href="#" className="text-2xl font-bold tracking-tighter text-white z-50">
-            AURA<span className="text-indigo-500">.</span>
+        <div className="container mx-auto px-5 sm:px-6 md:px-12 flex items-center justify-between">
+          <a href="/" className="text-2xl font-bold tracking-tighter text-white z-50">
+            SYED<span className="text-indigo-500">.</span>
           </a>
 
           {/* Desktop Nav */}
@@ -44,14 +51,18 @@ export const Navigation: React.FC = () => {
               <a
                 key={item.label}
                 href={item.href}
-                className="text-sm font-medium text-neutral-400 hover:text-white transition-colors duration-300"
+                className={`text-sm font-medium transition-colors duration-300 relative ${
+                  pathname === item.href
+                    ? 'text-white after:absolute after:-bottom-2 after:left-0 after:h-px after:w-full after:bg-indigo-400 after:rounded-full'
+                    : 'text-neutral-400 hover:text-white'
+                }`}
               >
                 {item.label}
               </a>
             ))}
             <InteractiveHoverButton 
               text="Start a Project" 
-              onClick={() => window.location.href = '#contact'}
+              onClick={() => window.location.href = '/contact'}
             />
           </div>
 
@@ -80,13 +91,17 @@ export const Navigation: React.FC = () => {
                 key={item.label}
                 href={item.href}
                 onClick={() => setIsMobileMenuOpen(false)}
-                className="text-3xl font-light text-white hover:text-indigo-400 transition-colors"
+                className={`text-3xl transition-colors ${
+                  pathname === item.href
+                    ? 'font-medium text-indigo-400'
+                    : 'font-light text-white hover:text-indigo-400'
+                }`}
               >
                 {item.label}
               </a>
             ))}
             <a
-              href="#contact"
+              href="/contact"
               onClick={() => setIsMobileMenuOpen(false)}
               className="px-8 py-3 text-lg font-semibold bg-white text-black rounded-full mt-8"
             >

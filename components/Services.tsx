@@ -38,14 +38,14 @@ const services = [
 
 export const Services: React.FC = () => {
   return (
-    <section id="services" className="py-24 bg-neutral-950 relative">
-      <div className="container mx-auto px-6 md:px-12">
+    <section id="services" className="py-24 md:py-32 bg-neutral-950 relative border-t border-white/5">
+      <div className="container mx-auto px-5 sm:px-6 md:px-12">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="mb-12 md:w-2/3"
+          className="mb-14 md:mb-16 md:w-2/3"
         >
           <h2 className="text-sm font-semibold text-indigo-400 uppercase tracking-widest mb-4">
             Our Expertise

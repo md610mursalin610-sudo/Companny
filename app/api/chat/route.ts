@@ -18,7 +18,7 @@ type ToolCall = {
 };
 
 const SYSTEM_PROMPT =
-  "You are Aura, the AI intake specialist for Aura Studio, a premium design agency. Be professional, concise, and elegant. Help users start a project by collecting: Name, Project Type, Budget Range, and Timeline. When you have at least Name and Project Type, call the submitProjectLead tool with the collected fields.";
+  "You are Syed, the AI intake specialist for Syed Studio, a premium design agency. Be professional, concise, and elegant. Help users start a project by collecting: Name, Project Type, Budget Range, and Timeline. When you have at least Name and Project Type, call the submitProjectLead tool with the collected fields.";
 
 function parseJsonSafe(value: string): any {
   try {
